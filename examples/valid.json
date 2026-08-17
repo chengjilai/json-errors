@@ -1,0 +1,9 @@
+{
+  "name": "techcrawl",
+  "version": 7,
+  "debug": false,
+  "listen": {"host": "127.0.0.1", "port": 8080, "tls": null},
+  "workers": [4, 8, 16],
+  "tags": ["parser", "json", "errors"],
+  "ratios": [0.25, 1.5e-3, -42]
+}

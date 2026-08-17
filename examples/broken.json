@@ -1,0 +1,9 @@
+{
+  "host": "localhost",
+  "port": 8080,
+  "debug": tru,
+  "retries": ,
+  "labels": ["build", "test" "deploy"],
+  "greeting": "hello\\qworld",
+  "timeout": 30,
+}
